@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointments - AfyaCare Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>AfyaCare Hospital</h1>
+    <p>Book Your Medical Appointment</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="appointment.html">Appointment</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+
+    <h2>Book an Appointment</h2>
+
+    <p>Please complete the form below.</p>
+
+    <form onsubmit="alert('Thank you! Your appointment request has been received.'); return false;">
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" required>
+
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" placeholder="Enter phone number" required>
+
+        <br><br>
+
+        <label>Email Address:</label>
+        <input type="email" placeholder="Enter email address" required>
+
+        <br><br>
+
+        <label>Gender:</label>
+        <select required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <br><br>
+
+        <label>Choose Department:</label>
+        <select required>
+            <option value="">Select Department</option>
+            <option>Outpatient</option>
+            <option>Emergency</option>
+            <option>Maternity</option>
+            <option>Laboratory</option>
+            <option>Pharmacy</option>
+        </select>
+
+        <br><br>
+
+        <label>Appointment Date:</label>
+        <input type="date" required>
+
+        <br><br>
+
+        <label>Reason for Appointment:</label>
+        <textarea rows="4" placeholder="Describe your reason"></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit Appointment</button>
+
+        <button type="reset">Reset Form</button>
+
+    </form>
+
+</main>
+
+<footer>
+    <p>© 2026 AfyaCare Hospital</p>
+</footer>
+
+</body>
+</html>
